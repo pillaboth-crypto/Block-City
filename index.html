@@ -2,59 +2,66 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>City Bloxx</title>
-    <meta name="viewport" content="user-scalable=0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101a2b">
+    <meta name="description" content="Build your skyline, one block at a time. Welcome to BLOCKTOWN.">
+    <title>BLOCKTOWN — Build Your Skyline</title>
     <link rel="stylesheet" type="text/css" href="./resource/CSS/main.css">
 </head>
 
 <body>
-	<div id="frame">
-		<div id="open">
-			<p id="title">city bloxx</p>
-			<div class="start" id="p-1" hidden>继续建造城市</div>
-			<div class="start" id="p0">新建城市</div>
-			<div class="start" id="p1">快速游戏</div>
-			<div class="start" id="p2">高分榜</div>
-			<div class="start" id="p3">帮助</div>
-		</div>
-		<div id ="text" class="info"  hidden>
-		</div>
-		
-		<div id="score" hidden>
-			<div class="mediumTitle">最好成绩</div>
-			<div class="smallTitle">城市模式</div>
-			<div class="rank" id="citymax">最高分：0</div>
-			<div class="smallTitle">快速模式</div>
-			<div class="rank" id="q0">第1名：人口：0 层数：0</div>
-			<div class="rank" id="q1">第2名：人口：0 层数：0</div>
-			<div class="rank" id="q2">第3名：人口：0 层数：0</div>
-		</div>
-		<div id="foot" hidden>
-				按下空格键返回上级
-		</div>
-	</div>
-	<div id ="canvs" hidden>
-		<canvas id="mainCanvas" class="canv"></canvas>
-		<canvas id="leftCanvas" class="canv"></canvas>
-		<canvas id="levelCanvas" class="canv"></canvas>
-		<canvas id="populationCanvas" class="canv"></canvas>
-		<canvas id="compareCanvas" class="canv"></canvas>
-		<canvas id="groundCanvas" class="canv"></canvas>
-		<canvas id="houseCanvas" class="canv"></canvas>
-		<canvas id="prepareCanvas" class="canv"></canvas>
-	</div>
-	<div id="canvas-frame">
-		<canvas id="LifeCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
-		<canvas id="ComboCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
-		<canvas id="HeightCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
-		<canvas id="PeopleCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
-	</div>
+    <div id="frame">
+        <div id="open">
+            <div class="brand-mark" aria-hidden="true">▦</div>
+            <p id="title">BLOCKTOWN</p>
+            <p class="tagline">BUILD YOUR SKYLINE</p>
+            <div class="menu-list" aria-label="Main menu">
+                <div class="start" id="p-1" hidden>CONTINUE CITY</div>
+                <div class="start" id="p0">NEW CITY</div>
+                <div class="start" id="p1">QUICK PLAY</div>
+                <div class="start" id="p2">LEADERBOARD</div>
+                <div class="start" id="p3">HOW TO PLAY</div>
+            </div>
+            <div class="menu-hint">↑ ↓  SELECT <span>·</span> SPACE  CONFIRM</div>
+            <div class="version-label">A LITTLE CITY. A BIG DREAM.</div>
+        </div>
+
+        <div id="text" class="info" hidden></div>
+
+        <div id="score" hidden>
+            <div class="mediumTitle">LEADERBOARD</div>
+            <div class="smallTitle">CITY BUILDER</div>
+            <div class="rank" id="citymax">Best population: 0</div>
+            <div class="smallTitle">QUICK PLAY</div>
+            <div class="rank" id="q0">#1 · Population: 0 · Floors: 0</div>
+            <div class="rank" id="q1">#2 · Population: 0 · Floors: 0</div>
+            <div class="rank" id="q2">#3 · Population: 0 · Floors: 0</div>
+        </div>
+        <div id="foot" hidden>PRESS SPACE TO GO BACK</div>
+    </div>
+
+    <div id="canvs" hidden>
+        <canvas id="mainCanvas" class="canv"></canvas>
+        <canvas id="leftCanvas" class="canv"></canvas>
+        <canvas id="levelCanvas" class="canv"></canvas>
+        <canvas id="populationCanvas" class="canv"></canvas>
+        <canvas id="compareCanvas" class="canv"></canvas>
+        <canvas id="groundCanvas" class="canv"></canvas>
+        <canvas id="houseCanvas" class="canv"></canvas>
+        <canvas id="prepareCanvas" class="canv"></canvas>
+    </div>
+
+    <div id="canvas-frame">
+        <canvas id="LifeCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
+        <canvas id="ComboCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
+        <canvas id="HeightCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
+        <canvas id="PeopleCanvas" class="GameCanvas" width="2434" height="1260"></canvas>
+    </div>
+
     <script>
         document.getElementById("canvas-frame").style.visibility = "hidden";
     </script>
-</body>
-<footer>
     <script src="./resource/JS/three.js"></script>
     <script src="./resource/JS/main.js" type="text/javascript"></script>
-</footer>
+</body>
 </html>
