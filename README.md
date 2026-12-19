@@ -1,17 +1,31 @@
 # BLOCKTOWN
 
-A browser-based block-stacking and city-building arcade game inspired by the classic mobile City Bloxx.
+A browser-based arcade stacking game. Build your skyline one perfectly placed block at a time.
 
 ## Run locally
 
-Open `index.html` in a modern browser. The project uses the bundled Three.js library and local game assets.
+Open `index.html` in a modern browser. BLOCKTOWN uses a lightweight Canvas 2D game engine and has no build step or external runtime dependencies.
 
 ## Controls
 
-- **Arrow keys** — navigate menus and select building options.
-- **Space** — confirm a menu selection or place a building floor.
-- **Escape** — leave the current city-building session and return to the main menu.
+- **Space** or **tap/click the playfield** — drop the moving block.
+- **Enter** — start a game from the main menu.
+- **Escape** — return to the main menu.
+- **Sound button** — toggle game sounds.
 
-## Project notes
+## Gameplay
 
-The original building and city simulation logic is preserved. The BLOCKTOWN refresh begins with a redesigned English-language main menu and a new responsive arcade-inspired visual theme.
+- Stack moving floors to grow your city.
+- Keep the overlap between each floor; a missed block ends the run.
+- Perfectly aligned drops earn combo bonuses.
+- Your best score is saved locally in your browser.
+
+## Project structure
+
+- `index.html` — game interface and overlays.
+- `resource/CSS/main.css` — BLOCKTOWN visual theme and responsive layout.
+- `resource/JS/blocktown.js` — original Canvas 2D stacking engine.
+
+## Inspiration and attribution
+
+The stacking-game concept was informed by [Tower Game by iamkun](https://github.com/iamkun/tower_game), which is distributed under the MIT License. BLOCKTOWN's current Canvas engine and visual presentation are an independent implementation; no source files or artwork from that project are bundled here.
